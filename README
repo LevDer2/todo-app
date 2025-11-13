@@ -1,0 +1,22 @@
+ToDoList is a simple yet powerful task management application built with JavaScript.
+It allows users to create and manage their daily tasks in a clean, intuitive interface. All tasks are saved in the browser using Local Storage, so the list is preserved even after the page is refreshed or the browser is closed.
+
+Users can rename tasks, mark them as completed, delete individual tasks, or clear all tasks at once. This project was created to practice core JavaScript concepts like DOM manipulation, event handling, Local Storage, and dynamic UI updates.
+
+Features
+
+➕ Add tasks – Quickly create new tasks and add them to the list
+
+✏️ Rename tasks – Edit the text of an existing task
+
+✅ Mark tasks as completed – Mark one task as done
+
+✅✅ Mark all tasks as completed – Complete all tasks with a single action
+
+🗑️ Delete a single task – Remove a specific task from the list
+
+🧹 Delete all tasks – Clear the entire to-do list
+
+💾 Local Storage support – Tasks are automatically saved in the browser and restored on reload
+
+💻 Built with vanilla HTML, CSS, and JavaScript

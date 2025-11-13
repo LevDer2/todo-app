@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="./styles.css" />
+    <title>TODO LIST</title>
+  </head>
+  <body>
+    <!-- heading  -->
+    <div class="container">
+      <div class="todo-app">
+        <div class="header">
+          <h2 class="todo-app-title">To-Do List</h2>
+          <button class="delete-all">Delete all Tasks</button>
+          <button class="complete-all">Complete All tasks</button>
+        </div>  
+        <div class="row">
+          <input type="text" id="input-box" placeholder="Add your text" />
+          <button class="button">
+            <svg class="svgIcon" viewBox="0 0 384 512">
+              <path
+                d="M214.6 41.4c-12.5-12.5-32.8-12.5-45.3 0l-160 160c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L160 141.2V448c0 17.7 14.3 32 32 32s32-14.3 32-32V141.2L329.4 246.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3l-160-160z"
+              ></path>
+            </svg>
+          </button>
+        </div>
+        <ul id="list-container"></ul>
+      </div>
+    </div>
+    <script type="module" src="./js.js"></script>
+  </body>
+</html>
